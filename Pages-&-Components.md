@@ -1,4 +1,5 @@
 Pages/Components:
+
 0. Nav Bar Component
   * Logo (go to home)
   * Shop 
